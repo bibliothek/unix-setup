@@ -17,9 +17,6 @@ fi
 # Set default branch name to main
 git config --global init.defaultBranch main
 
-# Enable credential helper
-git config --global credential.helper store
-
 # Use Neovim as diff/merge tool
 git config --global core.editor nvim
 git config --global diff.tool nvimdiff
