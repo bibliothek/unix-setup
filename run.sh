@@ -32,6 +32,11 @@ case "$(uname -s)" in
 esac
 export OS_DIR
 
+# Ask for the password once and keep the sudo timestamp fresh for the whole
+# run: NONINTERACTIVE brew (installer and casks) only uses sudo -n.
+sudo -v
+while true; do sudo -n true; sleep 60; kill -0 "$$" || exit; done 2> /dev/null &
+
 # Put Homebrew on PATH. Called before every script because brew is installed
 # mid-run, and each script runs in its own shell that inherits PATH from here.
 load_brew() {

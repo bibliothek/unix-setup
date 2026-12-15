@@ -26,7 +26,7 @@ again to clone and set up.
 current OS:
 
 ```
-sudo/                 sudo access and passwordless sudo
+sudo/                 sudo access
 apps/prerequisites/   what the rest of the run needs (brew, gum, node, ...)
 apps/optional/        offered through a gum picker
 apps/required/        the tools always installed
